@@ -1,0 +1,26 @@
+{
+  "name": "configsnapshot-backend",
+  "version": "1.0.0",
+  "description": "ArConfig backend - Oracle Fusion Configuration Management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "typecheck": "node --check server.js && node -e \"const fs=require('fs'),path=require('path');function check(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);if(fs.statSync(p).isDirectory())check(p);else if(f.endsWith('.js'))require('child_process').execFileSync(process.execPath,['--check',p],{stdio:'inherit'});}}check('src');\"",
+    "lint": "npm run typecheck"
+  },
+  "dependencies": {
+    "@fast-csv/parse": "^4.3.6",
+    "axios": "^1.7.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.22.3",
+    "firebase-admin": "^12.7.0",
+    "jszip": "^3.10.1",
+    "mongoose": "^8.4.0",
+    "nodemailer": "^10.0.10",
+    "qs": "^6.17.1"
+  }
+}
