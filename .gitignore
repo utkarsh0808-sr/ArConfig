@@ -12,3 +12,5 @@ backend/output/
 # Dependency and development caches
 node_modules/
 frontend/node_modules/.cache/
+
+ArConfig_BSON_Backup_20261201_221258/
